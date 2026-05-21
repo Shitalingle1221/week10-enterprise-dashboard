@@ -1,0 +1,7 @@
+export const API_BASE_URL = import.meta.env.VITE_API_BASE_URL || '/api';
+export const WS_URL = import.meta.env.VITE_WS_URL || 'ws://localhost:3001';
+export const LOCAL_STORAGE_KEYS = {
+  TOKEN: 'token',
+  REFRESH_TOKEN: 'refreshToken',
+  USER: 'user',
+};

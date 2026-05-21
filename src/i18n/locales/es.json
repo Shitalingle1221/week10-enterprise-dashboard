@@ -1,0 +1,79 @@
+{
+  "common": {
+    "loading": "Cargando...",
+    "save": "Guardar",
+    "cancel": "Cancelar",
+    "delete": "Eliminar",
+    "edit": "Editar",
+    "search": "Buscar",
+    "filter": "Filtrar",
+    "export": "Exportar",
+    "import": "Importar",
+    "refresh": "Actualizar",
+    "close": "Cerrar",
+    "submit": "Enviar",
+    "back": "Atrás",
+    "next": "Siguiente",
+    "previous": "Anterior",
+    "yes": "Sí",
+    "no": "No",
+    "or": "o",
+    "and": "y"
+  },
+  "auth": {
+    "login": "Iniciar Sesión",
+    "logout": "Cerrar Sesión",
+    "register": "Registrarse",
+    "email": "Correo",
+    "password": "Contraseña",
+    "confirmPassword": "Confirmar Contraseña",
+    "name": "Nombre",
+    "forgotPassword": "¿Olvidaste tu contraseña?",
+    "rememberMe": "Recordarme",
+    "loginSuccess": "Inicio de sesión exitoso",
+    "loginFailed": "Inicio de sesión fallido",
+    "registerSuccess": "Registro exitoso",
+    "registerFailed": "Registro fallido"
+  },
+  "dashboard": {
+    "title": "Panel de Control",
+    "overview": "Resumen",
+    "analytics": "Análisis",
+    "settings": "Configuración",
+    "stats": "Estadísticas",
+    "recentActivity": "Actividad Reciente",
+    "reports": "Informes"
+  },
+  "notifications": {
+    "title": "Notificaciones",
+    "markAllAsRead": "Marcar todas como leídas",
+    "noNotifications": "Sin notificaciones",
+    "error": "Error",
+    "warning": "Advertencia",
+    "success": "Éxito",
+    "info": "Información"
+  },
+  "charts": {
+    "lineChart": "Gráfico de Líneas",
+    "barChart": "Gráfico de Barras",
+    "pieChart": "Gráfico Circular",
+    "areaChart": "Gráfico de Área"
+  },
+  "data": {
+    "total": "Total",
+    "count": "Cantidad",
+    "average": "Promedio",
+    "minimum": "Mínimo",
+    "maximum": "Máximo",
+    "growth": "Crecimiento",
+    "percentage": "Porcentaje"
+  },
+  "errors": {
+    "generic": "Ocurrió un error",
+    "networkError": "Error de red",
+    "unauthorized": "No autorizado",
+    "forbidden": "Prohibido",
+    "notFound": "No encontrado",
+    "serverError": "Error del servidor"
+  }
+}
